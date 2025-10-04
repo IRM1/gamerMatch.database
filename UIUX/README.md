@@ -6,34 +6,34 @@
 
 ## Main Application Screen/Home Screen
 
-![main app screen](./GamerMatchAppMainScreen.png)
+![main app screen](./GamerMatchAppMainScreen.PNG)
 
 - this is where the user selects whether or not they want to match with another user
 
 ## Matches Screen
 
-![matches screen](./GamerMatchMatchesScreen.png)
+![matches screen](./GamerMatchMatchesScreen.PNG)
 
 - displays matches in descending chronological order
 
 ## Matched User Screen
 
-![matched users](./GamerMatchMatchedUserScreen.png)
+![matched users](./GamerMatchMatchedUserScreen.PNG)
 
 - this is how two users share information with each other after matching
 
 ## Create Profile
 
-![Create Profile screen](./GamerMatchCreateProfile.png)
+![Create Profile screen](./GamerMatchCreateProfile.PNG)
 
 - this is where the user creates their profile
 
 ## Update Profile
 
-![update profile screen](./GamerMatchUpdateProfile.png)
+![update profile screen](./GamerMatchUpdateProfile.PNG)
 
 - updates to the user profile, as well as a link to deleting their profile are here
 
 ## Delete Profile
 
-![delete profile](./GamerMatchDeleteProfile.png)
+![delete profile](./GamerMatchDeleteProfile.PNG)
