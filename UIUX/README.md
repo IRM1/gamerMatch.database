@@ -37,3 +37,5 @@
 ## Delete Profile
 
 ![delete profile](./GamerMatchDeleteProfile.PNG)
+
+- User can delete profile or keep it, which navigates back to update profile screen
