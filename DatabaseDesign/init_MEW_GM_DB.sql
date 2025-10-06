@@ -52,23 +52,23 @@ CREATE TABLE User (
 
 CREATE TABLE UserGames (
 
-    User INT NOT NULL
-    , Game INT NOT NULL
-    , PRIMARY KEY (User, Game)
-    , FOREIGN KEY (User) REFERENCES User(User_Id)
-    , FOREIGN KEY (Game) REFERENCES Game(Game_Id)
+    User_Id INT NOT NULL
+    , Game_Id INT NOT NULL
+    , PRIMARY KEY (User_Id, Game_Id)
+    , FOREIGN KEY (User_Id) REFERENCES User(User_Id)
+    , FOREIGN KEY (Game_Id) REFERENCES Game(Game_Id)
 );
 
 -- DROP TABLE IF EXISTS Matched_User;
 
 CREATE TABLE Matched_User (
 
-    User INT NOT NULL
-    , Liked_User INT NOT NULL
+    User_Id INT NOT NULL
+    , Liked_User_Id INT NOT NULL
     , Is_Matched BOOLEAN DEFAULT 0
-    , PRIMARY KEY (User, Liked_User)
-    , FOREIGN KEY (User) REFERENCES User(User_Id)
-    , FOREIGN KEY (Liked_User) REFERENCES User(User_Id)
+    , PRIMARY KEY (User_Id, Liked_User_Id)
+    , FOREIGN KEY (User_Id) REFERENCES User(User_Id)
+    , FOREIGN KEY (Liked_User_Id) REFERENCES User(User_Id)
 
 );
 
@@ -109,3 +109,4 @@ INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Palworld', 1, 1, 9);
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Civilization', 1, 0, 10);
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Resident Evil', 1, 0, 14);
+
