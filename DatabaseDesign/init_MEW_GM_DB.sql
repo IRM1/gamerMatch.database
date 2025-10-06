@@ -69,4 +69,43 @@ CREATE TABLE Matched_User (
     , PRIMARY KEY (User, Liked_User)
     , FOREIGN KEY (User) REFERENCES User(User_Id)
     , FOREIGN KEY (Liked_User) REFERENCES User(User_Id)
+
 );
+
+INSERT INTO Console (Console_Name) VALUES ('PlayStation');
+INSERT INTO Console (Console_Name) VALUES ('Nintendo');
+INSERT INTO Console (Console_Name) VALUES ('Xbox');
+INSERT INTO Console (Console_Name) VALUES ('PC');
+
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('MOBA', 'Multiplayer Online Battle Arena');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('FPS', 'First Person Shooter');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('RPG', 'Role-Playing Game');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Sports', 'Sports');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Racing', 'Vroom Vroom');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Fighting', 'Boom Pow');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Puzzle', 'Big think');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Adventure', 'It''s dangerous bussiness steeping out your front door');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Survival', 'survive');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Strategy', 'strats');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Battle Royale', 'darn kids and their fortnite');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Sandbox', 'they yearn for the mines...');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Hero Shooter', 'toxic af');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Horror', 'spooky');
+
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Fortnite', 0, 1, 11);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Pokemon: Unite', 0, 1, 1);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Call of Duty', 1, 1, 2);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('League of Legends', 0, 1, 1);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Minecraft', 1, 1, 12);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Apex Legends', 0, 1, 11);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Overwatch', 0, 1, 13);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Valorant', 0, 1, 13);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('TLoZ: Tears of the Kingdom', 1, 0, 3);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('FIFA', 1, 1, 4);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Mario Kart World', 1, 1, 5);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Tekken', 1, 1, 6);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Tetris', 1, 0, 7);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Assassin''s Creed', 1, 0, 8);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Palworld', 1, 1, 9);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Civilization', 1, 0, 10);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Resident Evil', 1, 0, 14);
