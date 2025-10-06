@@ -40,18 +40,18 @@ This builds on the logical model but with column data types and constraints mark
 - This would be our "Matches" page query:
 
 ```
-SELECT Liked_User_Id 
-FROM Matched_User 
+SELECT Liked_User_Id, liked_user.First_Name
+FROM Matched_User AS mu
+INNER JOIN User AS liked_user
+    ON liked_user.User_Id = mu.Liked_User_Id
 WHERE Matched != 0;
 ```
 
 - This would be our Main Profile viewing page/home query:
 
 ```
-SELECT u.First_Name, u.About_User, c.Console_Name, g.Game_Title
+SELECT u.First_Name, u.About_User, g.Game_Title
 FROM User AS u
-INNER JOIN Console AS c
-    ON u.Preferred_Console = c.Console_Id
 INNER JOIN User_Games AS ug
     ON u.User_Id = ug.User_Id
 INNER JOIN Game AS g
