@@ -37,16 +37,6 @@ This builds on the logical model but with column data types and constraints mark
 
 ## Business Questions and SQL Queries
 
-- This would be our "Matches" page query:
-
-```
-SELECT Liked_User_Id, liked_user.First_Name
-FROM Matched_User AS mu
-INNER JOIN User AS liked_user
-    ON liked_user.User_Id = mu.Liked_User_Id
-WHERE Matched != 0;
-```
-
 - This would be our Main Profile viewing page/home query:
 
 ```
@@ -59,7 +49,17 @@ INNER JOIN Game AS g
 WHERE u.Preferred_Console = ; -- desired console here
 ```
 
-- This would be for displaying a matched user to interact and exchange info with
+- This would be our "Matches" page query where all the matches are displayed in rows:
+
+```
+SELECT Liked_User_Id, liked_user.First_Name
+FROM Matched_User AS mu
+INNER JOIN User AS liked_user
+    ON liked_user.User_Id = mu.Liked_User_Id
+WHERE Matched != 0;
+```
+
+- This would be for displaying a specific matched user to interact and exchange info with:
 
 ```
 SELECT liked_user.First_Name, liked_user.Gamertag, liked_user.About_User
