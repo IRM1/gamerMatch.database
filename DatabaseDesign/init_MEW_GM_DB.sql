@@ -110,3 +110,24 @@ INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Civilization', 1, 0, 10);
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Resident Evil', 1, 0, 14);
 
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Evan', 'Timmons', '1991-01-16', 'timmonsevan@gmail.com', 'dudeicidal', 1);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Sarah', 'Henderson', '1993-05-22', 'sarah.henderson93@gmail.com', 'QueenBee93', 2);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Liam', 'Garcia', '2000-11-04', 'liamg2000@yahoo.com', 'NightFalcon', 4);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Ava', 'Robinson', '1998-03-14', 'ava.robinson98@gmail.com', 'PixieShot', 3);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Noah', 'Williams', '1995-09-10', 'noah_williams95@hotmail.com', 'ZeroByte', 2);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Isabella', 'Moore', '2002-07-30', 'isa.moore02@gmail.com', 'EchoDream', 1);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Mason', 'Davis', '1989-12-02', 'mason.davis89@yahoo.com', 'RetroRogue', 4);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Olivia', 'Clark', '1996-02-19', 'olivia.clark96@gmail.com', 'NovaHeart', 3);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('James', 'Lopez', '1990-08-23', 'jlopez90@gmail.com', 'ShadowPulse', 1);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Emma', 'Rodriguez', '1997-04-11', 'emma.rod97@yahoo.com', 'Sn1perKitten', 2);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Benjamin', 'Scott', '1988-06-09', 'benscott88@gmail.com', 'LagWizard', 4);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Charlotte', 'Perez', '2001-10-25', 'charperez01@gmail.com', 'MoonSurfer', 3);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Elijah', 'Turner', '1994-01-05', 'elijah.turner94@yahoo.com', 'RogueCore', 2);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Amelia', 'Morris', '1999-12-17', 'ameliamorris99@gmail.com', 'BlitzBerry', 1);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Logan', 'Hill', '1992-03-29', 'logan.hill92@gmail.com', 'CrashPilot', 4);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Sophia', 'Adams', '1995-11-08', 'sophia.adams95@hotmail.com', 'NeonNova', 3);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Alexander', 'Baker', '1991-04-21', 'alexbaker91@gmail.com', 'JetStreamX', 2);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Mia', 'Carter', '1998-09-02', 'mia.carter98@gmail.com', 'LunaHawk', 1);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Jacob', 'Mitchell', '1993-05-15', 'jacobmitch93@gmail.com', 'WarpedLogic', 4);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Harper', 'Evans', '2000-02-27', 'harper.evans00@gmail.com', 'CrimsonAce', 3);
+
