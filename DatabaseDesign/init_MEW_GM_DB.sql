@@ -131,3 +131,23 @@ INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Conso
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Jacob', 'Mitchell', '1993-05-15', 'jacobmitch93@gmail.com', 'WarpedLogic', 4);
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Harper', 'Evans', '2000-02-27', 'harper.evans00@gmail.com', 'CrimsonAce', 3);
 
+INSERT INTO UserGames VALUES (1, 1);
+INSERT INTO UserGames VALUES (2, 1);
+INSERT INTO UserGames VALUES (3, 1);
+INSERT INTO UserGames VALUES (4, 1);
+INSERT INTO UserGames VALUES (5, 1);
+INSERT INTO UserGames VALUES (6, 1);
+INSERT INTO UserGames VALUES (7, 1);
+INSERT INTO UserGames VALUES (8, 1);
+INSERT INTO UserGames VALUES (9, 1);
+INSERT INTO UserGames VALUES (10, 1);
+INSERT INTO UserGames VALUES (11, 1);
+INSERT INTO UserGames VALUES (12, 1);
+INSERT INTO UserGames VALUES (13, 1);
+INSERT INTO UserGames VALUES (14, 1);
+INSERT INTO UserGames VALUES (15, 1);
+INSERT INTO UserGames VALUES (16, 1);
+INSERT INTO UserGames VALUES (17, 1);
+INSERT INTO UserGames VALUES (18, 1);
+INSERT INTO UserGames VALUES (19, 1);
+INSERT INTO UserGames VALUES (20, 1);
