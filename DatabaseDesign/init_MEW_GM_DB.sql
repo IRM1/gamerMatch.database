@@ -133,6 +133,21 @@ INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
 ('Grounded 2', TRUE, TRUE, 3),
 ('Wuchang: Fallen Feathers', TRUE, FALSE, 3),
 ('Marvel Rivals', TRUE, TRUE, 2);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
+('Astro Bot', TRUE, FALSE, 15),
+('Still Wakes the Deep', TRUE, FALSE, 14),
+('Helldivers 2', TRUE, TRUE, 2),
+('Black Myth: Wukong', TRUE, FALSE, 3),
+('Thank Goodness You''re Here!', TRUE, FALSE, 3),
+('Lego Horizon Adventures', TRUE, TRUE, 3),
+('Warhammer 40,000: Space Marine 2', TRUE, TRUE, 2),
+('Final Fantasy VII Rebirth', TRUE, FALSE, 3),
+('The Plucky Squire', TRUE, FALSE, 3),
+('Super Mario Party Jamboree', TRUE, TRUE, 16);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
+('Persona 3 Reload', TRUE, FALSE, 3),
+('Dragon Quest I & II HD-2D Remake', TRUE, FALSE, 3),
+('Plants vs Zombies: Replanted', TRUE, TRUE, 10);
 
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Evan', 'Timmons', '1991-01-16', 'timmonsevan@gmail.com', 'dudeicidal', 1);
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Sarah', 'Henderson', '1993-05-22', 'sarah.henderson93@gmail.com', 'QueenBee93', 2);
