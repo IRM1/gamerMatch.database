@@ -91,6 +91,8 @@ INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Battle Royale', 'darn
 INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Sandbox', 'they yearn for the mines...');
 INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Hero Shooter', 'toxic af');
 INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Horror', 'spooky');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Platformer', 'Don''t trip');
+INSERT INTO Genre (Genre_Name, Genre_Description) VALUES ('Party', 'WOO!');
 
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Fortnite', 0, 1, 11);
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Pokemon: Unite', 0, 1, 1);
@@ -120,6 +122,17 @@ INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
 ('Metal Gear Solid Delta: Snake Eater', TRUE, FALSE, 8),
 ('WWE 2K25', TRUE, TRUE, 4),
 ('Forza Horizon 5', TRUE, TRUE, 5);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
+('Battlefield 6', TRUE, TRUE, 2),
+('Hogwarts Legacy', TRUE, FALSE, 3),
+('Hollow Knight: Silksong', TRUE, FALSE, 3),
+('Clair Obscur: Expedition 33', TRUE, FALSE, 3),
+('Metal Gear Solid Delta: Snake Eater', TRUE, FALSE, 8),
+('Mafia: The Old Country', TRUE, FALSE, 8),
+('Gears of War: Reloaded', TRUE, TRUE, 2),
+('Grounded 2', TRUE, TRUE, 3),
+('Wuchang: Fallen Feathers', TRUE, FALSE, 3),
+('Marvel Rivals', TRUE, TRUE, 2);
 
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Evan', 'Timmons', '1991-01-16', 'timmonsevan@gmail.com', 'dudeicidal', 1);
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Sarah', 'Henderson', '1993-05-22', 'sarah.henderson93@gmail.com', 'QueenBee93', 2);
@@ -162,4 +175,3 @@ INSERT INTO UserGames VALUES (17, 1);
 INSERT INTO UserGames VALUES (18, 1);
 INSERT INTO UserGames VALUES (19, 1);
 INSERT INTO UserGames VALUES (20, 1);
-
