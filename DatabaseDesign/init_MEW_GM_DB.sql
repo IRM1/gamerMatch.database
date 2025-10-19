@@ -109,6 +109,17 @@ INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Palworld', 1, 1, 9);
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Civilization', 1, 0, 10);
 INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES ('Resident Evil', 1, 0, 14);
+INSERT INTO Game (Game_Title, Single_Player, Multi_Player, Primary_Genre) VALUES
+('Monster Hunter: Wilds', TRUE, TRUE, 3),
+('EA Sports College Football 26', TRUE, TRUE, 4),
+('Kingdom Come: Deliverance II', TRUE, FALSE, 3),
+('Elden Ring: Nightreign', TRUE, TRUE, 3),
+('NBA 2K26', TRUE, TRUE, 4),
+('The Elder Scrolls IV: Oblivion Remastered', TRUE, FALSE, 3),
+('Mafia: The Old Country', TRUE, FALSE, 8),
+('Metal Gear Solid Delta: Snake Eater', TRUE, FALSE, 8),
+('WWE 2K25', TRUE, TRUE, 4),
+('Forza Horizon 5', TRUE, TRUE, 5);
 
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Evan', 'Timmons', '1991-01-16', 'timmonsevan@gmail.com', 'dudeicidal', 1);
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Sarah', 'Henderson', '1993-05-22', 'sarah.henderson93@gmail.com', 'QueenBee93', 2);
@@ -151,3 +162,4 @@ INSERT INTO UserGames VALUES (17, 1);
 INSERT INTO UserGames VALUES (18, 1);
 INSERT INTO UserGames VALUES (19, 1);
 INSERT INTO UserGames VALUES (20, 1);
+
