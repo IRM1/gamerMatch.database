@@ -169,6 +169,9 @@ INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Conso
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Mia', 'Carter', '1998-09-02', 'mia.carter98@gmail.com', 'LunaHawk', 1);
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Jacob', 'Mitchell', '1993-05-15', 'jacobmitch93@gmail.com', 'WarpedLogic', 4);
 INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Harper', 'Evans', '2000-02-27', 'harper.evans00@gmail.com', 'CrimsonAce', 3);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('John', 'Doe', '2006-06-06', 'leAntichrist@gmail.com', 'D33vil', 2);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Jane', 'Doe', '1995-02-14', 'JaneDOH@gmail.com', 'DohDoh', 3);
+INSERT INTO `User` (First_Name, Last_Name, Dob, Email, Gamertag, Preferred_Console) VALUES ('Electric', 'Wizard', '1692-06-06', 'dopethrone@gmail.com', 'puffpuffp4$$', 1);
 
 INSERT INTO UserGames VALUES (1, 1);
 INSERT INTO UserGames VALUES (2, 1);
@@ -333,4 +336,5 @@ INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (8, 19, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (10, 22, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (1, 22, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (1, 2, FALSE);
+
 
