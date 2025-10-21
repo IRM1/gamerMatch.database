@@ -293,6 +293,21 @@ INSERT INTO UserGames VALUES (19, 14);
 INSERT INTO UserGames VALUES (2, 16);
 INSERT INTO UserGames VALUES (21, 31);
 INSERT INTO UserGames VALUES (9, 14);
+INSERT INTO UserGames VALUES (21, 1);
+INSERT INTO UserGames VALUES (21, 2);
+INSERT INTO UserGames VALUES (21, 18);
+INSERT INTO UserGames VALUES (21, 50);
+INSERT INTO UserGames VALUES (21, 6);
+INSERT INTO UserGames VALUES (21, 41);
+INSERT INTO UserGames VALUES (21, 43);
+INSERT INTO UserGames VALUES (21, 12);
+INSERT INTO UserGames VALUES (21, 31);
+INSERT INTO UserGames VALUES (22, 1);
+INSERT INTO UserGames VALUES (22, 2);
+INSERT INTO UserGames VALUES (23, 1);
+INSERT INTO UserGames VALUES (23, 2);
+INSERT INTO UserGames VALUES (23, 23);
+INSERT INTO UserGames VALUES (23, 42);
 
 INSERT INTO Matched_User VALUES (1, 6, 1);
 INSERT INTO Matched_User VALUES (21, 20, 1);
@@ -336,5 +351,6 @@ INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (8, 19, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (10, 22, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (1, 22, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (1, 2, FALSE);
+
 
 
