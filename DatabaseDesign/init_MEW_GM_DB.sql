@@ -18,7 +18,7 @@ CREATE TABLE Genre (
 CREATE TABLE Console (
 
     Console_Id TINYINT PRIMARY KEY AUTO_INCREMENT NOT NULL
-    , Console_Name VARCHAR(10) NOT NULL
+    , Console_Name VARCHAR(12) NOT NULL
 );
 
 -- DROP TABLE IF EXISTS Game;
@@ -333,3 +333,4 @@ INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (8, 19, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (10, 22, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (1, 22, FALSE);
 INSERT INTO Matched_User(User, Liked_User, Is_Matched) VALUES (1, 2, FALSE);
+
