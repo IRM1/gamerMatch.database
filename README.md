@@ -28,25 +28,37 @@ GamerMatch was created to solve a common problem among gamers: finding compatibl
 
 ## Project Composition
 
-### MVP
-- **Link:** `https://github.com/WSU-kduncan/cs4900-m-e-w-industries/blob/main/MVP.md`  
+## MVP
+
+- **Link:** [MVP.md](https://github.com/WSU-kduncan/cs4900-m-e-w-industries/blob/main/MVP.md)  
 - **Summary:** Defines the current focus of the GamerMatch MVP, including who the app is for, who it is not for, and the core entities (users, games, matches) that the system is built around.
 
+---
 
-### UI / UX Design
-- **Link:** `https://github.com/WSU-kduncan/cs4900-m-e-w-industries/tree/main/UIUX`  
+## UI / UX Design
+
+- **Link:** [UI/UX Designs](https://github.com/WSU-kduncan/cs4900-m-e-w-industries/tree/main/UIUX)  
 - **Summary:** Contains screenshots and descriptions of the GamerMatch user flows, wireframes, and visual design including profile creation, browsing, and matching screens.
 
-### Database Design / Database Instructions
-- **Link:** `.https://github.com/WSU-kduncan/cs4900-m-e-w-industries/tree/main/DatabaseDesign#readme`  
+---
+
+## Database Design / Database Instructions
+
+- **Link:** [Database Design & Instructions](https://github.com/WSU-kduncan/cs4900-m-e-w-industries/tree/main/DatabaseDesign#readme)  
 - **Summary:** Documents the conceptual, logical, and physical database models, including tables for users, games, genres, consoles, and user matches, along with setup instructions.
 
-### API Repository
-- **Link:** `https://github.com/WSU-kduncan/cs4900-api-m-e-w-industries`  
+---
+
+## API Repository
+
+- **Link:** [GamerMatch API Repository](https://github.com/WSU-kduncan/cs4900-api-m-e-w-industries)  
 - **Summary:** Java Spring Boot backend service that provides all implemented GET, POST, PUT, DELETE, and PATCH endpoints used by the GamerMatch frontend and Bruno testing.
 
-### Web Design / UI Repository
-- **Link:** `https://github.com/WSU-kduncan/cs4900-ui-m-e-w-industries`
+---
+
+## Web Design / UI Repository
+
+- **Link:** [GamerMatch UI Repository](https://github.com/WSU-kduncan/cs4900-ui-m-e-w-industries)  
 - **Summary:** Angular frontend implementation that allows users to create, browse, update, and delete GamerMatch profiles using live API integration.
 
 ---
