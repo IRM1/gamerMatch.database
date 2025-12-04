@@ -4,15 +4,19 @@
 
 ### Conceptual Model
 
-Our conceptual model showing the flow of data in our app with major data fields in our entities.
+High-level view of how data flows through the app and how the main entities relate to each other, including their major data fields.  
+![Conceptual Model](./images/Conceptual.png)
 
 ### Logical Model
 
-Our logical model including primary and foreign keys (indicated in red underlined font)
+Detailed model of the tables, including primary keys and foreign keys (highlighted in red with underlined font).  
+![Logical Model](./images/Logical.png)
 
 ### Physical Model
 
-This builds on the logical model but with column data types and constraints marked
+Database implementation view showing column data types, constraints, and how they build on the logical model.  
+![Physical Model](./images/Physical.png)
+
 
 ## Initializing our database using Docker and DBeaver
 
