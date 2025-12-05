@@ -28,3 +28,37 @@ This document defines the **current truth of the GamerMatch MVP** based on what 
 - Messaging entity (planned for future).
 - Admin or system management entities.
 - Authentication/session entities for WSU-only restriction.
+
+## Actions
+
+### When:
+- A user wants to set up their gaming identity by adding their gamertag, platform preferences (e.g., PC, Xbox), and favorite games.
+- A user is looking for new teammates and wants to browse a list of other players with similar interests.
+
+### When NOT:
+- A user wants to chat in real-time or coordinate specific session times (messaging is a future feature).
+- A user is currently playing a video game; this app is for finding teammates *before* the gaming session starts.
+
+---
+
+## Links
+
+### Where:
+- The application is accessed via a standard web browser on desktop or mobile devices.
+- The user interface is hosted on a web URL (or local server during development).
+
+### Where NOT:
+- This is *not* a native mobile application downloadable from the Apple App Store or Google Play Store.
+- This is *not* an application integrated directly into a console dashboard (like the Xbox or PlayStation interface).
+
+---
+
+## Actions 
+
+### Why:
+- To solve the specific problem of struggling to find compatible teammates quickly and efficiently.
+- To filter potential teammates based on specific criteria like game ownership and platform availability.
+
+### Why NOT:
+- This is *not* intended to be a general social media platform for status updates or photo sharing.
+- This is *not* a marketplace for buying or trading video games.
