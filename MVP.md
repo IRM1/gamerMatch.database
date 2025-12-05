@@ -45,7 +45,7 @@ This document defines the **current truth of the GamerMatch MVP** based on what 
 
 ### Where:
 - The application is accessed via a standard web browser on desktop or mobile devices.
-- The user interface is hosted on a web URL (or local server during development).
+- The user interface is hosted on a local server 
 
 ### Where NOT:
 - This is *not* a native mobile application downloadable from the Apple App Store or Google Play Store.
