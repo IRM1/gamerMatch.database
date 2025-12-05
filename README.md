@@ -61,5 +61,42 @@ GamerMatch was created to solve a common problem among gamers: finding compatibl
 - **Link:** [GamerMatch UI Repository](https://github.com/WSU-kduncan/cs4900-ui-m-e-w-industries)  
 - **Summary:** Angular frontend implementation that allows users to create, browse, update, and delete GamerMatch profiles using live API integration.
 
+## Presentation PDF
+
+- **Link:** [MEW GamerMatch Final Presentation](./MEW_Final.pdf)  
+- **Summary:** Final project presentation used for the in-class demo, summarizing the business case, MVP, database design, API endpoints, and UI flows for GamerMatch.
+
+
+## Final App Screenshots
+
+### Add User
+
+- Fill in all fields and click the **"Add User"** button to add a user to the database.
+
+![Add User Form](./images/addUserForm.png)
+
+- The page refreshes and the newly added user appears at the bottom of the list.
+
+![Added User](./images/addedUser.png)
+
+### Update User
+
+- Fill in all fields and click the **"Update User"** button to update the user’s information.
+
+![Update User Form](./images/updateUserForm.png)
+
+- The page refreshes and the user’s information is updated.
+
+![Updated User](./images/updatedUser.png)
+
+### Delete User
+
+- Enter the user ID number and press the **"Delete"** button.  
+- The user profile is deleted and the page refreshes.
+
+![Delete User Form](./images/deleteUserForm.png)
+
+
+
 ---
 
