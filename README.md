@@ -1,102 +1,58 @@
-# GamerMatch  
-MEW Industries  
+# GamerMatch
 
-A web application that helps gamers discover compatible teammates based on shared gaming preferences.
+GamerMatch is a Wright State student gaming app focused on helping players discover compatible teammates, match, and chat inside one product.
 
----
+This repository is the project hub for the broader GamerMatch system. It contains the product overview, database design, UI/UX reference material, screenshots, and presentation assets. The running application code lives in the dedicated API and UI repositories.
 
-## Project Information
+## Team
 
-### Project Name  
-**GamerMatch**  
-By MEW Industries (Muhammad, Evan, Wesley)
+MEW Industries:
 
-### Project Overview  
-GamerMatch is a web application that helps players find compatible teammates based on their games and gaming preferences.
+- Muhammad
+- Evan
+- Wesley
 
-### Project Description  
-GamerMatch was created to solve a common problem among gamers: finding compatible teammates quickly and efficiently. Many students struggle to organize multiplayer or co-op gaming sessions due to differences in game preferences, platforms, and availability. GamerMatch allows users to create gamer profiles that include their platform and favorite games, then browse and connect with other players who share similar interests. While the original idea focused on WSU-only access and in-app messaging, the current system focuses on core profile management and player discovery, with additional features planned for future versions.
+## Current MVP
 
-### Project Goals
-- Enable gamers to easily create and manage their gaming profiles.  
-- Allow users to browse and discover other gamers based on shared interests.  
-- Build a scalable system that supports future features such as messaging and student authentication.
+The current MVP is centered on a WSU-only player community and now includes:
 
----
+- WSU-domain account creation and sign in
+- gamer profiles with console and game preferences
+- swipe-style player discovery
+- mutual-match logic
+- in-app direct messaging between matched users
 
+## Repositories
 
+- [GamerMatch API](https://github.com/IRM1/gamerMatch.api): Spring Boot backend for auth, discovery, matching, messaging, and profile flows
+- [GamerMatch UI](https://github.com/IRM1/gameMatch-ui): Angular frontend with the auth experience, discovery deck, inbox, and profile editor
 
-## Project Composition
+## What Is In This Repo
 
-## MVP
+- [MVP definition](./MVP.md)
+- [Database design and local setup](./DatabaseDesign/README.md)
+- [UI/UX reference](./UIUX/README.md)
+- [Final presentation](./MEW_Final.pdf)
+- [`images/`](./images) for screenshots and presentation assets
 
-- **Link:** [MVP.md](https://github.com/IRM1/gamerMatch.main/blob/main/MVP.md)  
-- **Summary:** Defines the current focus of the GamerMatch MVP, including who the app is for, who it is not for, and the core entities (users, games, matches) that the system is built around.
+## Local Stack Order
 
----
+Run the system in this order:
 
-## UI / UX Design
+1. Database from [`DatabaseDesign`](./DatabaseDesign)
+2. Backend from `gamerMatch.api/demo`
+3. Frontend from `gameMatch-ui/mew-ui`
 
-- **Link:** [UI/UX Designs](https://github.com/IRM1/gameMatch-ui/blob/main/README.md)  
-- **Summary:** Contains screenshots and descriptions of the GamerMatch user flows, wireframes, and visual design including profile creation, browsing, and matching screens.
+Local URLs:
 
----
+- UI: `http://127.0.0.1:4200`
+- API: `http://127.0.0.1:8080/GamerMatch`
 
-## Database Design / Database Instructions
+## Product Direction
 
-- **Link:** [Database Design & Instructions](https://github.com/IRM1/gamerMatch.main/tree/main/DatabaseDesign)  
-- **Summary:** Documents the conceptual, logical, and physical database models, including tables for users, games, genres, consoles, and user matches, along with setup instructions.
+GamerMatch is no longer just a CRUD classroom demo. The current application direction is a polished, student-focused social matching product where Wright State gamers can:
 
----
-
-## API Repository
-
-- **Link:** [GamerMatch API Repository](https://github.com/IRM1/gamerMatch.api)  
-- **Summary:** Java Spring Boot backend service that provides all implemented GET, POST, PUT, DELETE, and PATCH endpoints used by the GamerMatch frontend and Bruno testing.
-
----
-
-## Web Design / UI Repository
-
-- **Link:** [GamerMatch UI Repository](https://github.com/WSU-kduncan/cs4900-ui-m-e-w-industries)  
-- **Summary:** Angular frontend implementation that allows users to create, browse, update, and delete GamerMatch profiles using live API integration.
-
-## Presentation PDF
-
-- **Link:** [MEW GamerMatch Final Presentation](./MEW_Final.pdf)  
-- **Summary:** Final project presentation used for the in-class demo, summarizing the business case, MVP, database design, API endpoints, and UI flows for GamerMatch.
-
-
-## Final App Screenshots
-
-### Add User
-
-- Fill in all fields and click the **"Add User"** button to add a user to the database.
-
-![Add User Form](./images/addUserForm.png)
-
-- The page refreshes and the newly added user appears at the bottom of the list.
-
-![Added User](./images/addedUser.png)
-
-### Update User
-
-- Fill in all fields and click the **"Update User"** button to update the user’s information.
-
-![Update User Form](./images/updateUserForm.png)
-
-- The page refreshes and the user’s information is updated.
-
-![Updated User](./images/updatedUser.png)
-
-### Delete User
-
-- Enter the user ID number and press the **"Delete"** button.  
-- The user profile is deleted and the page refreshes.
-
-![Delete User Form](./images/deleteUserForm.png)
-
-
-
----
-
+- present themselves through a player card
+- discover other campus gamers through a deck-style flow
+- unlock conversations through mutual interest
+- maintain a safer, campus-only community using WSU email domains
